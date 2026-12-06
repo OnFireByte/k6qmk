@@ -165,6 +165,13 @@ byte, frames parsed when A1 drops, only the wake notification acknowledged.
 The result was immediate: `A6 51 89` is answered with `B6 51 77` and the module
 advertises.
 
+## Home-row mods (branch)
+
+The `home-row-mods` branch adds urob-style timeless home-row mods and a small
+set of combos on top of the release firmware. See
+[docs/home-row-mods.md](docs/home-row-mods.md) for the ZMK-to-QMK mapping, the
+home-row layout, the combo table and the tuning knobs.
+
 ## Credits
 
 This firmware exists because of these people's work:
