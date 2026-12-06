@@ -167,32 +167,32 @@ advertises.
 
 ## Credits
 
-This project stands on a lot of other people's work. The source files keep their
-original headers; in particular:
+This firmware exists because of these people's work:
 
-- **[SonixQMK](https://github.com/SonixQMK/qmk_firmware)** — the SN32 QMK port,
-  the `sn32_develop` tree, SonixFlasher and the `iton_bt` driver.
-- **[mintyleaf](https://github.com/mintyleaf)** — the Keychron K6 port
-  ([PR #390](https://github.com/SonixQMK/qmk_firmware/pull/390)) and the later
+- **[mintyleaf](https://github.com/mintyleaf)** — created the Keychron K6 port
+  ([PR #390](https://github.com/SonixQMK/qmk_firmware/pull/390)) and later got
+  Bluetooth working on it in the
   [`mintyleaf_k6`](https://github.com/mintyleaf/qmk_firmware/tree/mintyleaf_k6)
-  branch with the BT bring-up fixes; `ansi.c` and the keymaps derive from it.
-- **[mgrenonville](https://github.com/mgrenonville)** — Keychron K3 v2 Bluetooth
-  support ([PR #501](https://github.com/SonixQMK/qmk_firmware/pull/501)),
-  including the stock-firmware disassembly and the stock-style transport;
-  `k6_bt.c` is adapted from their `k3_bt.c`.
-- **[1Conan](https://github.com/1Conan)** — the original ITON Bluetooth driver
-  ([PR #292](https://github.com/SonixQMK/qmk_firmware/pull/292)) and the SPI
-  protocol constants used here.
-- **[reubenjs](https://github.com/reubenjs)** — ITON driver rework and the
-  SPI-slave analysis ([PR #485](https://github.com/SonixQMK/qmk_firmware/pull/485),
-  [ChibiOS-Contrib#72](https://github.com/SonixQMK/ChibiOS-Contrib/pull/72)),
-  which identified why the module ignored commands.
-- **[CanUnesi](https://github.com/CanUnesi)** — the
-  [QMK-on-K6 guide](https://github.com/CanUnesi/QMK-on-K6), including the
-  boot-pad procedure and photos.
-- **QMK**, **ChibiOS**, **ChibiOS-Contrib**, and **lib8tion**.
-- **Keychron** — the stock K6 firmware used as the behavioural reference.
-- **VIA** by Olivia / the-via — protocol, app and the definition validator.
+  branch; `ansi.c` and the keymaps derive from that work.
+- **[mgrenonville](https://github.com/mgrenonville)** — reverse engineered the
+  stock K3 v2 firmware and built the stock-style ITON transport
+  ([PR #501](https://github.com/SonixQMK/qmk_firmware/pull/501)); `k6_bt.c` is
+  adapted from it, and that transport is what made the module respond on this
+  board after every command had been silently ignored.
+- **[1Conan](https://github.com/1Conan)** — wrote the original ITON Bluetooth
+  driver and mapped the SPI protocol
+  ([PR #292](https://github.com/SonixQMK/qmk_firmware/pull/292)).
+- **[reubenjs](https://github.com/reubenjs)** — reworked that driver and
+  identified the SN32 SPI-slave behaviour that made the module ignore commands
+  ([PR #485](https://github.com/SonixQMK/qmk_firmware/pull/485),
+  [ChibiOS-Contrib#72](https://github.com/SonixQMK/ChibiOS-Contrib/pull/72)).
+- **[CanUnesi](https://github.com/CanUnesi)** — wrote the
+  [QMK-on-K6 guide](https://github.com/CanUnesi/QMK-on-K6) with the
+  disassembly and boot-pad procedure used for flashing.
+- **dexter93, KeijoMika, Adam Honse, Stephen Peery** — the earlier
+  Keychron/Redragon/Kemove ports this K6 port is built on.
+
+Each source file keeps its original copyright header and SPDX identifier.
 
 ## License
 
