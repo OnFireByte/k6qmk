@@ -40,3 +40,8 @@
 #define COMBO_SHOULD_TRIGGER
 #define COMBO_TERM 30
 #define COMBO_QUICK_TAP_MS 75
+
+/* Let VIA's "EEPROM Reset" button (Settings/Debug -> Connected Device
+ * Debugging) reset the dynamic keymap back to the compiled defaults. Without
+ * this the VIA command is ignored and the old keymap survives a reflash. */
+#define VIA_EEPROM_ALLOW_RESET

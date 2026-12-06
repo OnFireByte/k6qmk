@@ -98,8 +98,25 @@ The keymap is still the VIA keymap, so VIA keeps working. Two things to know:
 
 - VIA's dynamic keymap lives in EEPROM. If the keyboard already has a VIA
   keymap saved, flashing this firmware does not replace it. Reset the dynamic
-  keymap (or set the home-row mods in VIA) to get the new defaults.
+  keymap (see below) to get the new defaults.
 - Combos and the Chordal Hold geometry are compiled in; VIA cannot edit them.
+
+The build defines `VIA_EEPROM_ALLOW_RESET`, so the reset button works:
+
+1. Open VIA with the keyboard on USB.
+2. Go to the Settings/Debug tab and find **Connected Device Debugging**.
+3. Click **EEPROM Reset** → **Reset**.
+
+That restores the compiled keymap onto the dynamic layers and clears the
+macros. Without that build option the same button is silently ignored.
+
+If you are running an older build, or just want a reset without rebuilding,
+assign the QMK `EE_CLR` keycode to a spare key and press it:
+
+1. In VIA, select a key you can live without for one press.
+2. Choose **Any** from the keycode picker and enter `0x7c03` (`EE_CLR`).
+3. Press the physical key. QMK clears the EEPROM and restarts; the compiled
+   defaults come back.
 
 The VIA definition (`firmware/keychron_k6_ansi_via.json`) is unchanged.
 
