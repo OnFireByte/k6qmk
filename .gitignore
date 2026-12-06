@@ -1,0 +1,20 @@
+# Build artifacts and tools
+.build/
+*.o
+*.d
+*.elf
+*.map
+*.bin.tmp
+
+# Downloads / local tools
+sonixflasher-*
+Sonix Keyboard Flasher/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
