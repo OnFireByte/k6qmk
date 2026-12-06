@@ -13,7 +13,10 @@ profile switching, battery query, idle sleep and wake.
 
 ## Download
 
-Grab the firmware from [Releases](../../releases/latest):
+Grab the firmware from
+**[Releases](https://github.com/OnFireByte/k6qmk/releases/latest)** — direct
+download:
+[`keychron_k6_rgb_v2_ansi_via_bt.bin`](https://github.com/OnFireByte/k6qmk/releases/latest/download/keychron_k6_rgb_v2_ansi_via_bt.bin).
 
 | Asset | |
 | --- | --- |
